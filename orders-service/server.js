@@ -13,5 +13,5 @@ app.get('/orders/order-service',(req,res)=>{
     })
 })
 app.listen(5001,()=>{
-    console.log("Order service is running on port 5001")
+    console.log("Order service is running on port 5001 with")
 })
