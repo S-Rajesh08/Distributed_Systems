@@ -5,7 +5,9 @@ require('dotenv').config()
 const {client,ClientConnect}=require('./config/redis')
 const queue=require('./config/Queue')
 const worker=require('./config/Worker')
-
+const samplefunction=()=>{ 
+    console.log("To check the understanding about branching")
+}
 ClientConnect();
 queue.add('Notification',{
     user:101,
